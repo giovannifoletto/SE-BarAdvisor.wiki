@@ -61,6 +61,8 @@ Nel nostro progetto utilizzeremo i seguenti parametri per definire il lavoro com
 
 ## Goal (breve descrizione del goal dello sprint)
 
+Il goal di questo sprint è quello di riuscire ad implementare le funzioni base dell'applicazione, ovvero registrazione e login, e la back-bone del progetto quindi gli schemi del Locale e dell'Evento. Inoltre, l'implementazione del routing tra gli elementi/ le pagine creati a livello frontend e tutti gli endpoint a livello backend. Infine, una versione non completa dei componenti più complessi come il profilo Locale e il profilo Evento.
+
 ## Sprint planning (Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
 tabella e burndown chart)
 
