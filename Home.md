@@ -28,8 +28,8 @@ Documenti:
 Nella repository avremo la seguente struttura:
 - file README.md
 - directory frontend
--- file server.js
--- directory APIv1
+    - file server.js
+    - directory APIv1
 
 - directory backend
 
