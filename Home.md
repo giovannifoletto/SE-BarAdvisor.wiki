@@ -2,9 +2,9 @@
 
 # Team Members
 
-- Giovanni Foletto, $218065$, @giovannifoletto
-- Giuseppe Ostacchini, $218812$, @beppeOsta
-- Daniele Carraro, $218542$, @diocarro
+- Giovanni Foletto, $$218065$$, @giovannifoletto
+- Giuseppe Ostacchini, $$218812$$, @beppeOsta
+- Daniele Carraro, $$218542$$, @diocarro
 
 # 
 
