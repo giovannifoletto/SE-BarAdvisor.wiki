@@ -26,6 +26,15 @@ Documenti:
 
 ## Organizzazione Repository
 
+Nella repository avremo la seguente struttura:
+- file README.md
+- directory frontend
+-- file server.js
+-- directory APIv1
+
+- directory backend
+
+
 ## Strategia di branching
 
 La nostra strategia di branching è la GitFlow Workflow. Di fatto quindi manterremo queste branch:  
