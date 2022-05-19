@@ -27,6 +27,14 @@ Documenti:
 
 ## Strategia di branching
 
+La nostra strategia di branching è la GitFlow Workflow. Di fatto quindi manterremo queste branch:  
+main (che conterrà il codice production-ready)
+development (che conterrà il codice in development)
+feature branches (saranno più di una e conterranno una feature per branch)
+
+Per ogni feature verrà aperta una branch dal development e quando sarà finita allora si mergerà di nuovo nel development.
+La branch main di base conterrà sempre il codice di ogni release.
+
 ## Product backlog
 
 Guardare il link nella sezione "Links e documentazione".
