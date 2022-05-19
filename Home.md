@@ -40,3 +40,10 @@ La branch main di base conterrà sempre il codice di ogni release.
 Guardare il link nella sezione "Links e documentazione".
 
 ## Definizione di "Fatto"
+
+Nel nostro progetto utilizzeremo i seguenti parametri per definire il lavoro completato:
+- Una feature completa è stata implementata e pronta a essere mergata nel development branch.
+- Codice testato e funzionante
+- Codice commentato adeguatamente
+- Codice scritto secondo le regole di linting definite nella root directory
+- API documentata secondo gli standard openAPI.
