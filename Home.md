@@ -69,7 +69,7 @@ Il goal di questo sprint è quello di riuscire ad implementare le funzioni base 
 
 ## Test cases
 
-(Inserire link allo spreadsheet dei test cases per lo sprint)
+https://docs.google.com/spreadsheets/d/1iJQsxkhdVOzT24k7C1QqwF9Zj3NriDJ-ztCm1HWQhnM/edit?usp=sharing
 
 ## Sprint review
 
