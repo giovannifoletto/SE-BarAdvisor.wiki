@@ -19,7 +19,6 @@ La project idea, BarAdvisor, è un'applicazione in cui i Gestori dei Locali poss
 
 Documenti:
 
-- Deliverable #4: Product Backlog - https://docs.google.com/document/d/16rehLyABzN7Js_ZVhloJa-OQath7OSZhOE8YumTBFcE/edit?usp=sharing 
 - (da eliminare, è questo documento) Deliverable #5: Sprint Backlog - https://docs.google.com/document/d/1O-MFFwRIaYNcgZgootyXmMyA0EN6aQWXyLxU_jJNu2A/edit?usp=sharing
 
 # Sezione generale
@@ -47,7 +46,7 @@ La branch main di base conterrà sempre il codice di ogni release.
 
 ## Product backlog
 
-Guardare il link nella sezione "Links e documentazione".
+https://docs.google.com/document/d/16rehLyABzN7Js_ZVhloJa-OQath7OSZhOE8YumTBFcE/edit?usp=sharing
 
 ## Definizione di "Fatto"
 
