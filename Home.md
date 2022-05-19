@@ -12,13 +12,9 @@
 
 La project idea, BarAdvisor, è un'applicazione in cui i Gestori dei Locali possono, in modo facile e intuitivo, pubblicizzare le proprie attività quali il proprio Locale e gli Eventi organizzati. Allo stesso tempo, i Clienti possono trovare tutte le informazioni necessarie in un unico posto insieme alla garanzia della massima qualità tramite il sistema di recensioni e ranking.
 
-## Links
+## Links e documentazione
 
 - Apiary: https://baradvisor.docs.apiary.io/
-
-## Documentation
-
-API Documentation: https://baradvisor.docs.apiary.io/# 
 
 Documenti:
 
