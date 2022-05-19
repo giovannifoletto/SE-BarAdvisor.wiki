@@ -63,15 +63,22 @@ Nel nostro progetto utilizzeremo i seguenti parametri per definire il lavoro com
 
 Il goal di questo sprint è quello di riuscire ad implementare le funzioni base dell'applicazione, ovvero registrazione e login, e la back-bone del progetto quindi gli schemi del Locale e dell'Evento. Inoltre, l'implementazione del routing tra gli elementi/ le pagine creati a livello frontend e tutti gli endpoint a livello backend. Infine, una versione non completa dei componenti più complessi come il profilo Locale e il profilo Evento.
 
-## Sprint planning (Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con
-tabella e burndown chart)
+## Sprint planning
 
-## Test cases (Inserire link allo spreadsheet dei test cases per lo sprint)
+(Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart)
 
-## Sprint review (Commentare aspetti rilevanti del meeting: demo e discussione successiva)
+## Test cases
 
-## Product backlog refinement (Commentare aspetti rilevanti del meeting e variazioni al product
-backlog)
+(Inserire link allo spreadsheet dei test cases per lo sprint)
 
-## Sprint retrospective (Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione
-di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
+## Sprint review
+
+(Commentare aspetti rilevanti del meeting: demo e discussione successiva)
+
+## Product backlog refinement
+
+(Commentare aspetti rilevanti del meeting e variazioni al product backlog)
+
+## Sprint retrospective
+
+(Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
