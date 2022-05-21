@@ -66,6 +66,7 @@ Il goal di questo sprint è quello di riuscire ad implementare le funzioni base 
 ## Sprint planning
 
 (Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart)
+- Sprint planning: https://docs.google.com/spreadsheets/d/1H1t9FGW3eCfxdHbUJt08vVwTrv169JhIcOzZGdPh1jQ/edit?usp=sharing
 
 ## Test cases
 
