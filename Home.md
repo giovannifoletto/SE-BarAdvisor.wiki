@@ -74,7 +74,7 @@ https://docs.google.com/spreadsheets/d/1iJQsxkhdVOzT24k7C1QqwF9Zj3NriDJ-ztCm1HWQ
 
 ## Sprint review
 
-(Commentare aspetti rilevanti del meeting: demo e discussione successiva)
+Durante lo sprint review abbiamo utilizzato la demo dell'applicazione, svolgendo tutti i task che ci eravamo prefissati di implementare. In questa fase abbiamo corretto gli ultimi bug sull'integrazione backend-frontend e abbiamo constatato che il prodotto funziona.
 
 ## Product backlog refinement
 
@@ -82,4 +82,7 @@ https://docs.google.com/spreadsheets/d/1iJQsxkhdVOzT24k7C1QqwF9Zj3NriDJ-ztCm1HWQ
 
 ## Sprint retrospective
 
-(Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.)
+Durante il meeting finale siamo riusciti a notare delle mancanze di alcune funzionalità e abbiamo corretto piccoli errori di implementazione, trovati durante la demo.
+Durante lo sprint abbiamo usato la piattaforma Trello che ha fornito un supporto per il metodo di sviluppo agile molto importante per mentenere il focus sugli obiettivi e le funzionalità da implementare.
+
+Non abbiamo riscontrato particolari problemi in questa fase.
