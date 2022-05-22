@@ -78,7 +78,7 @@ Durante lo sprint review abbiamo utilizzato la demo dell'applicazione, svolgendo
 
 ## Product backlog refinement
 
-(Commentare aspetti rilevanti del meeting e variazioni al product backlog)
+Durante il meeting non abbiamo avuto particolari aggiunte al product backlog, e quindi possiamo continuare a sviluppare seguendo la tabella di marcia prestabilita.
 
 ## Sprint retrospective
 
