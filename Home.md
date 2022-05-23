@@ -32,6 +32,11 @@ Nella repository avremo la seguente struttura:
     - directory APIv1
 
 - directory backend
+    - file server.js
+    - directory controllers (viene messa tutta la logica dietro gli endpoint)
+    - directory middleware (vengono messe quelle funzioni di middleware come il check dell'autenticazione)
+    - directory models (vengono salvati i modelli del database)
+    - directory routes (vengono salvati i vari file in cui vengono specificati gli endpoint)
 
 
 ## Strategia di branching
