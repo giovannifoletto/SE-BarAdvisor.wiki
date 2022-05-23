@@ -67,10 +67,10 @@ Nel nostro progetto utilizzeremo i seguenti parametri per definire il lavoro com
 ## Goal
 
 Il goal di questo sprint è quello di riuscire ad implementare le funzioni base dell'applicazione, ovvero registrazione e login, e la back-bone del progetto quindi gli schemi del Locale e dell'Evento. Inoltre, l'implementazione del routing tra gli elementi/ le pagine creati a livello frontend e tutti gli endpoint a livello backend. Infine, una versione non completa dei componenti più complessi come il profilo Locale e il profilo Evento.
+Abbiamo corretto lo product backlog (minestrone #4) perché ci siamo accorti solo iniziando questo sprint che avevamo sbagliato a compilarlo.
 
 ## Sprint planning
 
-(Commentare aspetti rilevanti del meeting + inserire link allo Sprint Backlog con tabella e burndown chart)
 - Sprint planning: https://docs.google.com/spreadsheets/d/1H1t9FGW3eCfxdHbUJt08vVwTrv169JhIcOzZGdPh1jQ/edit?usp=sharing
 
 ## Test cases
@@ -79,7 +79,7 @@ https://docs.google.com/spreadsheets/d/1iJQsxkhdVOzT24k7C1QqwF9Zj3NriDJ-ztCm1HWQ
 
 ## Sprint review
 
-Durante lo sprint review abbiamo utilizzato la demo dell'applicazione, svolgendo tutti i task che ci eravamo prefissati di implementare. In questa fase abbiamo corretto gli ultimi bug sull'integrazione backend-frontend e abbiamo constatato che il prodotto funziona.
+Durante lo sprint review abbiamo utilizzato la demo dell'applicazione, svolgendo tutti i task che ci eravamo prefissati di implementare. In questa fase abbiamo corretto gli ultimi bug sull'integrazione backend-frontend e abbiamo constatato che il prodotto funziona. 
 
 ## Product backlog refinement
 
