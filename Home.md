@@ -19,7 +19,7 @@ La project idea, BarAdvisor, è un'applicazione in cui i Gestori dei Locali poss
 
 Documenti:
 
-- (da eliminare, è questo documento) Deliverable #5: Sprint Backlog - https://docs.google.com/document/d/1O-MFFwRIaYNcgZgootyXmMyA0EN6aQWXyLxU_jJNu2A/edit?usp=sharing
+Sprint Backlog #1 - https://docs.google.com/document/d/1O-MFFwRIaYNcgZgootyXmMyA0EN6aQWXyLxU_jJNu2A/edit?usp=sharing
 
 # Sezione generale
 
