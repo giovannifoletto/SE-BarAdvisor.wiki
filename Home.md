@@ -15,7 +15,6 @@ La project idea, BarAdvisor, è un'applicazione in cui i Gestori dei Locali poss
 ## Links e documentazione
 
 - Apiary: https://baradvisor.docs.apiary.io/
-- Heroku: 
 
 Documenti:
 
