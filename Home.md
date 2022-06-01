@@ -92,3 +92,19 @@ Durante lo sprint abbiamo usato la piattaforma Trello che ha fornito un supporto
 Non abbiamo riscontrato particolari problemi in questa fase e siamo riusciti a completare tutti gli obiettivi che ci eravamo prefissati per questo sprint, pur partendo con un po' di ritardo.
 
 # Sezione Sprint #2
+
+## Goal
+
+L'obiettivo di questo sprint è il completamento dell'implementazione delle funzioni pianificate nello sprint planning, che consistono in funzioni aggiuntive rispetto a quelle base implementate nel primo sprint che consentono l'aggiunta di funzionalità utili per l'utente e previste dal product backlog. L'obiettivo principale è quello dell'implementazione delle API a backend ovvero la creazione e il testing degli endpoint previsti per la corretta esecuzione delle funzionalità. Si cercherà comunque di sviluppare la parte frontend il più possibile; inoltre il deploy dell'applicazione su Heroku e la realizzazione della parte di testing automatico.
+
+## Sprint planning
+
+- Sprint planning: https://docs.google.com/spreadsheets/d/1nYADwwiMMgtxhnrGiP8T5aY0JUH6ubG8jYyQ8DMP5T0/edit?usp=sharing
+
+## Test cases
+
+## Sprint review
+
+## Product backlog refinement
+
+## Sprint retrospective
