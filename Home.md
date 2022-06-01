@@ -90,3 +90,5 @@ Durante il meeting finale siamo riusciti a notare delle mancanze di alcune funzi
 Durante lo sprint abbiamo usato la piattaforma Trello che ha fornito un supporto per il metodo di sviluppo agile molto importante per mentenere il focus sugli obiettivi e le funzionalità da implementare.
 
 Non abbiamo riscontrato particolari problemi in questa fase e siamo riusciti a completare tutti gli obiettivi che ci eravamo prefissati per questo sprint, pur partendo con un po' di ritardo.
+
+# Sezione Sprint #2
