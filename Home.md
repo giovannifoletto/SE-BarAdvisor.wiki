@@ -108,7 +108,32 @@ https://docs.google.com/spreadsheets/d/1_R5MSdJ5yri0sUWBgFbSzsIKR1iwaD1mVD_7qnxD
 Durante le varie riunioni è emersa la necessità di rifare il frontend dall'inizio. Abbiamo quindi dovuto rivedere lo sprint backlog, riadattandolo al nuovo carico di lavoro. Per questa motivazione alcune feature, inizialmente in programma, non saranno implementate in questo sprint. 
 
 ## Product backlog refinement
+
 Come già specificato nello sprint review, a causa del cambio di programma dovuto al rifacimento del frontend alcune feature quali la gestione delle segnalazioni e la parte riguardante il "passaporto dei bar" non verranno implementate, essendo state considerate di minor importanza rispetto ad altre feature.
 
 ## Sprint retrospective
+
 Il gruppo ha dimostrato ottima coesione e si è ben suddiviso i compiti ottenendo un risultato soddisfacente. Abbiamo applicato la metodologia agile separando i compiti in micro-task, rendendo più facile dividersi il carico di lavoro e l'implementazione delle varie componenti tra loro. Inoltre ciò ci ha permesso di rivalutare un'intera parte del codice, senza compromettere il proseguimento delle altre attività.
+
+# Stack Tecnologico Utilizzato
+
+Nel progetto abbiamo utilizzato le seguenti tecnologie. 
+Per il frontend il framework `Vue3` con state manager (`Vuex Store`) e router integrato (`Vue Router`).
+Per il backend abbiamo usato `Nodejs`, con `express` come server http e `MongoDB` come database. Per la gestione della sicurezza abbiamo utilizzato i `JsonWebToken`. Inoltre utilizziamo la libreria `multer` per la gestione dei dati `formdata/multipart` e `Nodemailer` per l'invio delle email di notifica.
+
+# Diagramma infrastrutturale del deploy finale
+Il deploy viene organizzato in questo modo. 
+Sulla piattaforma Heroku si effettua l'hosting dell'api che risponde a tutte le route `/api/v?`, mentre il frontend viene compilato e iniettato a buildtime nella cartella `static` che risponde all'endpoint `/` del server.
+Il processo di rilascio viene sviluppato secondo questa pipeline:
+- ogni branch parte dal developmente e implementa una feature completamente
+- quando una feature è completa si effettua il merging nel development.
+- Se tutti i test del development passano, allora si effettua il merging nel main
+- Il codice nel main viene rilasciato sulla box di heroku automaticamente nella fase di staging, dove si effettua un testing manuale dell'interfaccia
+- Se l'ultimo tipo di test funziona, allora si rilascia il sito in production.
+
+# CI/CD
+
+
+
+
+
