@@ -102,6 +102,7 @@ L'obiettivo di questo sprint è il completamento dell'implementazione delle funz
 - Sprint planning: https://docs.google.com/spreadsheets/d/1nYADwwiMMgtxhnrGiP8T5aY0JUH6ubG8jYyQ8DMP5T0/edit?usp=sharing
 
 ## Test cases
+https://docs.google.com/spreadsheets/d/1_R5MSdJ5yri0sUWBgFbSzsIKR1iwaD1mVD_7qnxDy9U/edit?usp=sharing
 
 ## Sprint review
 
