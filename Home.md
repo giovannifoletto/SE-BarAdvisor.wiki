@@ -15,6 +15,7 @@ La project idea, BarAdvisor, è un'applicazione in cui i Gestori dei Locali poss
 ## Links e documentazione
 
 - Apiary: https://baradvisor.docs.apiary.io/
+- Heroku: https://se-baradvisor.herokuapp.com/
 
 Documenti:
 
@@ -132,6 +133,8 @@ Il processo di rilascio viene sviluppato secondo questa pipeline:
 - Se l'ultimo tipo di test funziona, allora si rilascia il sito in production.
 
 # CI/CD
+Il testing viene eseguito in automatico ogni push o pull request sulle branch: main, development.
+Ogni push sul main, corrisponde a una nuova buil dell'applicazione su heroku.
 
 
 
